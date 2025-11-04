@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<codeSystems>
+   <codeSystem id="2.16.840.1.113883.3.4424.13.5.31.2"
+               name="StatusZatrudnienia"
+               effectiveDate="2025-10-16T00:00:00"
+               displayName="Rodzaj zatrudnienia"
+               statusCode="final">
+      <desc xmlns:epsos="urn:epsos-org:ep:medication"
+            xmlns:cda="urn:hl7-org:v3"
+            xmlns:extPL="http://www.csioz.gov.pl/xsd/extPL/r3"
+            xmlns:pharm="urn:ihe:pharm"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xmlns:xs="http://www.w3.org/2001/XMLSchema"
+            language="pl-PL">Status zatrudnienia</desc>
+      <conceptList xmlns:epsos="urn:epsos-org:ep:medication"
+                   xmlns:cda="urn:hl7-org:v3"
+                   xmlns:extPL="http://www.csioz.gov.pl/xsd/extPL/r3"
+                   xmlns:pharm="urn:ihe:pharm"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns:xs="http://www.w3.org/2001/XMLSchema">
+            <codedConcept code="1" level="0" type="L">
+               <desc language="pl-PL">Osoba zatrudniona</desc>
+            </codedConcept>
+            <codedConcept code="2" level="0" type="L">
+               <desc language="pl-PL">Osoba przyjmowana do pracy</desc>
+            </codedConcept>
+         </conceptList>
+   </codeSystem>
+</codeSystems>

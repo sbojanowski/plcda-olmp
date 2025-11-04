@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<valueSets>
+   <valueSet xmlns:epsos="urn:epsos-org:ep:medication"
+             xmlns:cda="urn:hl7-org:v3"
+             xmlns:extPL="http://www.csioz.gov.pl/xsd/extPL/r3"
+             xmlns:pharm="urn:ihe:pharm"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xmlns:xs="http://www.w3.org/2001/XMLSchema"
+             id="2.16.840.1.113883.3.4424.13.11.25"
+             name="JezykDokumentu"
+             effectiveDate="2014-06-06T00:00:00"
+             statusCode="final"
+             displayName="Język dokumentu"
+             versionLabel="0.9.9">
+      <desc language="pl-PL">Język, w którym wystawiono dokument</desc>
+      <desc language="en-US">Human language of the document</desc>
+      <sourceCodeSystem id="2.16.840.1.113883.6.121" identifierName=""/>
+      <conceptList>
+            <concept code="pl-PL"
+                  codeSystem="2.16.840.1.113883.6.121"
+                  codeSystemName="Tags for the Identification of Languages"
+                  displayName="Polski"
+                  level="0"
+                  type="L"/>
+            <concept code="en-US"
+                  codeSystem="2.16.840.1.113883.6.121"
+                  codeSystemName="Tags for the Identification of Languages"
+                  displayName="English (US)"
+                  level="0"
+                  type="L"/>
+            <concept code="en-GB"
+                  codeSystem="2.16.840.1.113883.6.121"
+                  codeSystemName="Tags for the Identification of Languages"
+                  displayName="English (GB)"
+                  level="0"
+                  type="L"/>
+         </conceptList>
+   </valueSet>
+</valueSets>

@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="CDA_PL_IG_1.3.2.xsl" type="text/xsl"?>
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:extPL="http://www.csioz.gov.pl/xsd/extPL/r3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="extPL:ClinicalDocument">
+	<typeId extension="POCD_HD000040" root="2.16.840.1.113883.1.3"/>
+	<templateId root="2.16.840.1.113883.3.4424.13.10.1.52" extension="1.3.2"/>
+	<id extension="2345678" root="2.16.840.1.113883.3.4424.2.7.9999.44.1" displayable="false"/>
+	<code code="104988-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Medical fitness certificate">
+		<translation code="09.00" codeSystem="2.16.840.1.113883.3.4424.11.1.32" codeSystemName="KLAS_DOK_P1" displayName="Orzeczenie lekarza medycyny pracy"/>
+	</code>
+	<title>Orzeczenie lekarskie</title>
+	<effectiveTime value="20250811"/>
+	<confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25"/>
+	<languageCode code="pl-PL"/>
+	<setId extension="432231" root="2.16.840.1.113883.3.4424.2.7.9999.44.2"/>
+	<versionNumber value="1"/>
+
+	<recordTarget>
+		<templateId root="2.16.840.1.113883.3.4424.13.10.2.3"/>
+		<patientRole>
+			<id extension="12345" root="2.16.840.1.113883.3.4424.2.7.0.17.1" displayable="false"/>
+			<id extension="ABC123456" root="2.16.840.1.113883.4.330.380" displayable="true"/>
+			<addr>
+				<city>Rzym</city>
+				<postalCode>00187</postalCode>
+				<streetName>Via del Boccaccio</streetName>
+				<houseNumber>22</houseNumber>
+				<country>Włochy</country>
+			</addr>
+			<patient>
+				<name>
+					<given>Anna</given>
+					<family>Kowalska</family>
+				</name>
+			</patient>
+			<providerOrganization classCode="ORG">
+				<templateId root="2.16.840.1.113883.3.4424.13.10.2.2"/>
+				<id extension="000000001007" root="2.16.840.1.113883.3.4424.2.3.1" displayable="true"/>
+			</providerOrganization>
+		</patientRole>
+	</recordTarget>
+
+	<author>
+		<templateId root="2.16.840.1.113883.3.4424.13.10.2.150"/>
+		<functionCode code="LEK" codeSystem="2.16.840.1.113883.3.4424.11.3.18" displayName="Lekarz"/>
+		<time value="20250811"/>
+		<assignedAuthor>
+			<id extension="9999999" root="2.16.840.1.113883.3.4424.1.6.2" displayable="false"/>
+			<assignedPerson>
+				<templateId root="2.16.840.1.113883.3.4424.13.10.2.1"/>
+				<name>
+					<given>Aleksander</given>
+					<family>Nowak</family>
+				</name>
+			</assignedPerson>
+			<representedOrganization>
+                <templateId root="2.16.840.1.113883.3.4424.13.10.2.148"/>
+                <id extension="000000001007-01" root="2.16.840.1.113883.3.4424.2.3.2" displayable="true"/>
+                <name>Centrum Medycyny Pracy S.C. A. Nowak</name>
+				<telecom use="PUB" value="tel:52 522 00 00"/>
+                <addr>
+                    <country>Polska</country>
+                    <postalCode>85-001</postalCode>
+                    <city>Bydgoszcz</city>
+                    <streetName>Jagiellońska</streetName>
+                    <houseNumber>1</houseNumber>
+					<unitID>3</unitID>
+                </addr>
+                <asOrganizationPartOf>
+					<wholeOrganization>
+						<id extension="554-11-11-234" root="2.16.840.1.113883.3.4424.2.1"/>
+						<id extension="190407926" root="2.16.840.1.113883.3.4424.2.2.1"/>
+						<id extension="000000001007" root="2.16.840.1.113883.3.4424.2.3.1" displayable="true"/>
+					</wholeOrganization>
+				</asOrganizationPartOf>
+            </representedOrganization>
+		</assignedAuthor>
+	</author>
+
+	<custodian>
+		<templateId root="2.16.840.1.113883.3.4424.13.10.2.5"/>
+		<assignedCustodian>
+			<representedCustodianOrganization>
+				<id extension="000000099999" root="2.16.840.1.113883.3.4424.2.3.1" displayable="false"/>
+			</representedCustodianOrganization>
+		</assignedCustodian>
+	</custodian>
+	
+	<legalAuthenticator>
+		<templateId root="2.16.840.1.113883.3.4424.13.10.2.152"/>
+		<time value="20250811"/>
+		<signatureCode code="S"/>
+		<assignedEntity>
+			<id extension="9999999" root="2.16.840.1.113883.3.4424.1.6.2" displayable="true"/>
+			<assignedPerson>
+				<templateId root="2.16.840.1.113883.3.4424.13.10.2.1"/>
+				<name>
+					<given>Aleksander</given>
+					<family>Nowak</family>
+				</name>
+			</assignedPerson>
+		</assignedEntity>
+	</legalAuthenticator>
+
+	<inFulfillmentOf>
+        <templateId root="2.16.840.1.113883.3.4424.13.10.2.53"/>
+        <order classCode="ACT" moodCode="RQO">
+        	<id extension="2345678" root="2.16.840.1.113883.3.4424.7.4.1" displayable="false"/>
+    	</order>
+	</inFulfillmentOf>
+
+	<component typeCode="COMP">
+        <templateId root="2.16.840.1.113883.3.4424.13.10.2.151"/>
+        <structuredBody classCode="DOCBODY" moodCode="EVN">
+            <component typeCode="COMP">
+                <section classCode="DOCSECT" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.3.4424.13.10.3.244"/>
+                    <code code="104988-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Medical fitness certificate"/>
+					<title>Orzeczenie lekarskie nr 27/08/2025</title>
+                    <text>
+                        <paragraph>
+							<caption>Rodzaj badania lekarskiego:</caption>
+							<content ID="OBS_1">okresowe</content>, <content ID="OBS_2">kontrolne</content>
+						</paragraph>
+						<paragraph>
+							<caption ID="OBS_3">Orzeczenie lekarskie wydane na podstawie skierowania na badania lekarskie z dnia: 2025-08-01</caption>
+							W wyniku badania lekarskiego i oceny narażeń występujących na stanowisku pracy, stosownie do art. 43 pkt 2 i art. 229 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (.Dz. U. z 2022 r. poz. 1510, z późn.zm. ), orzeka się, że:
+						</paragraph>
+						<paragraph>
+							<caption>Pan(i):</caption>
+							Anna Kowalska
+						</paragraph>
+						<paragraph>
+							<caption>Nazwa dokumentu tożsamości:</caption>
+							Paszport
+						</paragraph>
+						<paragraph>
+							<caption>Seria i numer dokumentu tożsamości:</caption>
+							ABC123456
+						</paragraph>
+						<paragraph>
+							<caption>zamieszkały(-ła) w:</caption>
+							22 Via del Boccaccio, 10187 Rzym, Włochy
+						</paragraph>
+						<paragraph>
+							<caption ID="OBS_4">zatrudniony do pracy w:</caption>
+							Firma ABC, ul. Długa 8, 00-100 Warszawa
+						</paragraph>
+						<paragraph>
+							<caption>na stanowisku:</caption>
+							<content ID="OBS_5">Specjalista ds. sprzedaży</content>
+						</paragraph>
+						<paragraph ID="OBS_6">Osoba badana wobec istnienia przeciwwskazań zdrowotnych utraciła zdolność do wykonywania dotychczasowej pracy (symbol 23)
+						z dniem <content ID="OBS_7">2025-08-11</content></paragraph>
+						
+						<paragraph>
+							<caption ID="OBS_8">Data następnego badania okresowego:</caption>
+							2027-08-01
+						</paragraph>
+						<paragraph>
+							<caption>Miejscowość i data:</caption>
+							<content ID="OBS_9">Bydgoszcz</content>, 2025-08-11
+						</paragraph>
+                    </text>
+
+					<!--plCdaDocumentNumberEntry-->
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.3.4424.13.10.4.361" />
+							<code code="91886-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Document name [Identifier]" />
+							<statusCode code="completed" />
+							<value xsi:type="ST">26/08/2025</value>
+						</observation>
+					</entry>
+					
+					<!-- plCdaDateOfReferralEntry-->
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.3.4424.13.10.4.362" />
+							<code code="57202-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Date of Referral" />
+							<text>
+                                <reference value="#OBS_3"/>
+                            </text>
+							<statusCode code="completed" />
+							<value xsi:type="TS" value="20250801"/>
+						</observation>
+					</entry>
+
+					<!-- plCdaMedicalFitnessEncounterTypeEntry-->
+                    <entry>
+						<observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.3.4424.13.10.4.363" />
+							<code code="RBMP" codeSystem="2.16.840.1.113883.3.4424.13.5.31.5" codeSystemName="RodzajInformacjiDokumentuMedycynyPracy" displayName="Rodzaj badania lekarskiego medycyny pracy" />
+							<text>
+                                <reference value="#OBS_1"/>
+                            </text>
+							<statusCode code="completed" />
+							<value xsi:type="CD" code="2" codeSystem="2.16.840.1.113883.3.4424.13.5.31.1" codeSystemName="RodzajBadaniaMedycynyPracy" displayName="okresowe"/>
+						</observation>
+					</entry>
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.3.4424.13.10.4.363" />
+							<code code="RBMP" codeSystem="2.16.840.1.113883.3.4424.13.5.31.5" codeSystemName="RodzajInformacjiDokumentuMedycynyPracy" displayName="Rodzaj badania lekarskiego medycyny pracy" />
+							<text>
+                                <reference value="#OBS_2"/>
+                            </text>
+							<statusCode code="completed" />
+							<value xsi:type="CD" code="3" codeSystem="2.16.840.1.113883.3.4424.13.5.31.1" codeSystemName="RodzajBadaniaMedycynyPracy" displayName="kontrolne"/>
+						</observation>
+					</entry>
+
+					<!-- plCdaEmploymentStatusEntry -->
+                    <entry>
+						<observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.3.4424.13.10.4.364" />
+							<code code="SZMP" codeSystem="2.16.840.1.113883.3.4424.13.5.31.5" codeSystemName="RodzajInformacjiDokumentuMedycynyPracy" displayName="Status zatrudnienia w trakcie badania medycyny pracy" />
+							<text>
+                                <reference value="#OBS_4"/>
+                            </text>
+							<statusCode code="completed" />
+							<value xsi:type="CD" code="1" codeSystem="2.16.840.1.113883.3.4424.13.5.31.2" codeSystemName="StatusZatrudnienia" displayName="Osoba zatrudniona"/>
+						</observation>
+					</entry>
+
+					<!-- plCdaEmployerOccupationEntry-->
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.3.4424.13.10.4.367" />
+							<code code="85658-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Occupation [Type]" />
+							<text>
+								<reference value="#OBS_5"/>
+							</text>
+							<statusCode code="completed" />
+							<value xsi:type="ST">Specjalista ds. sprzedaży</value>
+
+							<!--plCdaEmployerParticipant-->
+							<participant typeCode="IND">
+								<templateId root="2.16.840.1.113883.3.4424.13.10.4.365"/>
+								<participantRole>
+									<id extension="138-22-22-234" root="2.16.840.1.113883.3.4424.2.1"/>
+									<id extension="190190190" root="2.16.840.1.113883.3.4424.2.2.1"/>
+									<addr>
+										<city>Bydgoszcz</city>
+										<postalCode>00-100</postalCode>
+										<streetName>Długa</streetName>
+										<houseNumber>8</houseNumber>
+									</addr>
+									<telecom value="tel:52 566 11 11"/>
+									<playingEntity>
+										<name>ABC Sp. z o.o.</name>
+									</playingEntity>
+								</participantRole>
+							</participant>
+						</observation>
+					</entry>
+
+					<!-- plCdaMedicalFitnessCertificateStatementForEmployedEntry -->
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.3.4424.13.10.4.368" />
+							<code code="OLMP" codeSystem="2.16.840.1.113883.3.4424.13.5.31.5" codeSystemName="RodzajInformacjiDokumentuMedycynyPracy" displayName="Orzeczenie lekarza medycyny pracy" />
+							<text>
+								<reference value="#OBS_6"/>
+							</text>
+							<statusCode code="completed" />
+							<value xsi:type="CD" code="5" codeSystem="2.16.840.1.113883.3.4424.13.5.31.3" codeSystemName="RodzajOrzeczeniaMedycynyPracy" displayName="osoba badana wobec istnienia przeciwwskazań zdrowotnych utraciła zdolność do wykonywania dotychczasowej pracy (symbol 23)"/>
+							
+							<!--plCdaIncapacityForWorkDateEntry-->
+							<entryRelationship typeCode="COMP">
+								<observation classCode="OBS" moodCode="EVN">
+									<templateId root="2.16.840.1.113883.3.4424.13.10.4.371" />
+									<code code="DUZP" codeSystem="2.16.840.1.113883.3.4424.13.5.31.5" codeSystemName="RodzajInformacjiDokumentuMedycynyPracy" displayName="Data utraty zdolności wykonywania dotychczasowej pracy" />
+									<text>
+										<reference value="#OBS_7"/>
+									</text>
+									<statusCode code="completed" />
+									
+									<value xsi:type="TS" value="20250811"/>
+								</observation>
+							</entryRelationship>
+						</observation>
+					</entry>
+
+					<!--plCdaFollowupVisitDateEntry-->
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.3.4424.13.10.4.369" />
+							<code code="57070-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Date next clinic visit" />
+							<text>
+								<reference value="#OBS_8"/>
+							</text>
+							<statusCode code="completed" />
+							<value xsi:type="TS" value="20270811"/>
+						</observation>
+					</entry>
+
+					<!--plCdaEncounterLocationEntry-->
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.3.4424.13.10.4.370" />
+							<code code="80412-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Encounter location"/>
+							<text>
+								<reference value="#OBS_9"/>
+							</text>
+							<statusCode code="completed" />
+							<value xsi:type="ST">Bydgoszcz</value>
+						</observation>
+					</entry>
+
+                </section>
+            </component>
+
+			<component>
+				<section>
+					<templateId root="2.16.840.1.113883.3.4424.13.10.3.245"/>
+                    <code code="48767-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Annotation comment [Interpretation] Narrative"/>
+					<title>Pouczenie</title>
+					<text>
+						<list listType="ordered">
+							<item>Orzeczenie lekarskie wydane w trybie odwołania jest ostateczne.</item>
+							<item>Orzeczenie lekarskie jest wydawane w dwóch egzemplarzach, z których jeden otrzymuje osoba badana, a drugi pracodawca.</item>
+						</list>
+						<list>
+							<caption>Symbole rodzaju orzeczenia:</caption>
+							<item>21 -wobec braku przeciwwskazań zdrowotnych zdolny do wykonywania pracy na wskazanym (dotychczasowym) stanowisku pracy</item>
+
+							<item>22 -wobec przeciwwskazań zdrowotnych niezdolny do wykonywania pracy na wskazanym (dotychczasowym)stanowisku pracy</item>
+							<item>23 -wobec przeciwwskazań zdrowotnych utracił zdolność do wykonywania dotychczasowej pracy</item>
+						</list>
+					</text>
+				</section>
+			</component>
+        </structuredBody>
+    </component>
+</ClinicalDocument>

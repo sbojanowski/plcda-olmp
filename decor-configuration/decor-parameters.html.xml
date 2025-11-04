@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<decor-parameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="iEHReu.DecorParameters.xsd">
+    <switchCreateSchematron0/>
+    <switchCreateSchematronWithWrapperIncludes0/>
+    <switchCreateSchematronWithWarningsOnOpen0/>
+    <switchCreateSchematronClosed0/>
+    <switchCreateSchematronWithExplicitIncludes0/>
+    <switchCreateDocHTML1/>
+    <switchCreateDocSVG0/>
+    <switchCreateDocDocbook0/>
+    <useLocalAssets1/>
+    <useLocalLogos1/>
+    <customLogos>
+        <logo src="assets/logos/ezdrowie-p1.png" href="http://ezdrowie.gov.pl/" title="eZdrowie - Projekt P1"/>
+    </customLogos>
+    <useLatestDecorVersion0/>
+    <inDevelopment1/>
+    <defaultLanguage>pl-PL</defaultLanguage>
+    <switchCreateDatatypeChecks1/>
+    <createDefaultInstancesForRepresentingTemplates0/>
+    <logLevel>ERROR</logLevel>
+    <examples>
+        <example src="examples/2.16.840.1.113883.3.4424.13.10.1.52-1.xml" templateId="2.16.840.1.113883.3.4424.13.10.1.52" name="Orzeczenie lekarza medycyny pracy - wstępne, zdolny do pojęcia pracy, tryb zwykły"/>
+        <example src="examples/2.16.840.1.113883.3.4424.13.10.1.52-2.xml" templateId="2.16.840.1.113883.3.4424.13.10.1.52" name="Orzeczenie lekarza medycyny pracy - okresowe, utrata zdolności do pracy, tryb odwoławczy"/>
+        <example src="examples/2.16.840.1.113883.3.4424.13.10.1.52-3.xml" templateId="2.16.840.1.113883.3.4424.13.10.1.52" name="Orzeczenie lekarza medycyny pracy - okresowe, szkodliwy wpływ pracy, tryb zwykły"/>
+        <example src="examples/2.16.840.1.113883.3.4424.13.10.1.52-4.xml" templateId="2.16.840.1.113883.3.4424.13.10.1.52" name="Orzeczenie lekarza medycyny pracy - kontrolne, podejrzenie choroby zawodowe, tryb odwoławczy"/>
+    </examples>
+    <dictionaries>
+        <!-- <dictionary name="PolskieKlasyfikatoryHL7v3" title="Polskie Klasyfikatory HL7 v3" src="dictionaries/PK_HL7V3.xml"/>-->       
+    </dictionaries>
+</decor-parameters>

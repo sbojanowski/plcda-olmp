@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<codeSystems>
+   <codeSystem id="2.16.840.1.113883.3.4424.13.5.31.5"
+               name="RodzajInformacjiDokumentuMedycynyPracy"
+               effectiveDate="2025-10-16T00:00:00"
+               displayName="Dane dokumentu medycyny pracy"
+               statusCode="final">
+      <desc xmlns:epsos="urn:epsos-org:ep:medication"
+            xmlns:cda="urn:hl7-org:v3"
+            xmlns:extPL="http://www.csioz.gov.pl/xsd/extPL/r3"
+            xmlns:pharm="urn:ihe:pharm"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xmlns:xs="http://www.w3.org/2001/XMLSchema"
+            language="pl-PL">Rodzaj informacji na dokumencie medycyny pracy</desc>
+      <conceptList xmlns:epsos="urn:epsos-org:ep:medication"
+                   xmlns:cda="urn:hl7-org:v3"
+                   xmlns:extPL="http://www.csioz.gov.pl/xsd/extPL/r3"
+                   xmlns:pharm="urn:ihe:pharm"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns:xs="http://www.w3.org/2001/XMLSchema">
+            <codedConcept code="RBMP" level="0" type="L">
+               <desc language="pl-PL">Rodzaj badania lekarskiego medycyny pracy</desc>
+            </codedConcept>
+            <codedConcept code="DUZP" level="0" type="L">
+               <desc language="pl-PL">Data utraty zdolności wykonywania dotychczasowej pracy</desc>
+            </codedConcept>
+            <codedConcept code="OLMP" level="0" type="L">
+               <desc language="pl-PL">Orzeczenie lekarza medycyny pracy</desc>
+            </codedConcept>
+            <codedConcept code="OPSP" level="0" type="L">
+               <desc language="pl-PL">Okres przeniesienia na inne stanowisko pracy</desc>
+            </codedConcept>
+            <codedConcept code="ROPS" level="0" type="L">
+               <desc language="pl-PL">Rodzaj okresu przeniesienia na inne stanowisko pracy</desc>
+            </codedConcept>
+            <codedConcept code="SZMP" level="0" type="L">
+               <desc language="pl-PL">Status zatrudnienia w trakcie badania medycyny pracy</desc>
+            </codedConcept>
+         </conceptList>
+   </codeSystem>
+</codeSystems>

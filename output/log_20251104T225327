@@ -1,0 +1,15 @@
+2025-11-04_22:53:27: Przygotowanie pliku DECOR do generowania wydania.
+2025-11-04_22:53:27: Generowanie pliku DECOR dla szablonu plCdaMedicalFitnessCertificate i wszystkich szablonów podrzednych.
+2025-11-04_22:53:28: Generowanie plików schematron'owych dla poszczególnych szablonów dokumentów.
+2025-11-04_22:53:28: Generowanie plików schematron'owych dla szablonu plCdaMedicalFitnessCertificate.
+ERROR  : +++ doGetAllTemplates template not found: 2.16.840.1.113883.3.4424.13.10.4.375 dynamic
+ERROR  : +++ value set skipped for use in schematron because the value set contents are missing - value set ZawodMedyczny: dynamic in rule plCdaOccupationalMedicineAuthor: 2025-10-16T00:00:00 (context=*[hl7:author[hl7:templateId[@root = '2.16.840.1.113883.3.4424.13.10.2.150']]]/hl7:author[hl7:templateId[@root = '2.16.840.1.113883.3.4424.13.10.2.150']]/hl7:functionCode)
+ERROR  : +++ value set skipped for use in schematron because the value set contents are missing - value set SpecjalnoscLekarza: dynamic in rule plCdaOccupationalMedicineAuthor: 2025-10-16T00:00:00 (context=*[hl7:author[hl7:templateId[@root = '2.16.840.1.113883.3.4424.13.10.2.150']]]/hl7:author[hl7:templateId[@root = '2.16.840.1.113883.3.4424.13.10.2.150']]/hl7:assignedAuthor[hl7:assignedPerson[hl7:templateId[@root = '2.16.840.1.113883.3.4424.13.10.2.1']]]/hl7:code[@codeSystem='2.16.840.1.113883.3.4424.11.3.3'])
+ERROR  : +++ value set skipped for use in schematron because the value set contents are missing - value set TargetAwareness: dynamic in rule plCdaEmployerParticipant: 2018-06-30T00:00:00 (context=*[hl7:templateId[@root = '2.16.840.1.113883.3.4424.13.10.4.365']]/hl7:awarenessCode)
+2025-11-04_22:53:30: Generowanie walidujących plików XSLT na podstawie utworzonych plików wydań schematon'owych..
+2025-11-04_22:53:30: Generowanie walidującego pliku XSLT dla szablonu plCdaMedicalFitnessCertificate.
+2025-11-04_22:53:31: Generowanie wydania HTML.
+2025-11-04_22:53:31: Generowanie wydania HTML dla wszystkich szablonów dokumentów.
+ERROR  : +++ doGetAllTemplates template not found: 2.16.840.1.113883.3.4424.13.10.4.375 dynamic
+2025-11-04_22:53:34: Kopiowanie zasobów dla wydania HTML (assets).
+2025-11-04_22:53:34: Kopiowanie przykładów dokumentów dla wydania HTML (examples).
